@@ -1,0 +1,6 @@
+# robots.txt for Emergency Electricals
+# Allow all search engines to crawl the whole site, including CSS, JS and images.
+User-agent: *
+Allow: /
+
+Sitemap: https://emergency-electricals.vercel.app/sitemap.xml

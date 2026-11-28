@@ -33,7 +33,7 @@ function renderServices(filter = 'all') {
 
     card.innerHTML = `
       <div class="card-img-wrapper">
-        <img src="${service.image}" alt="${service.title}" loading="lazy" onerror="handleImageError(this)" />
+        <img src="${service.image}" alt="${service.title}" width="900" height="600" loading="lazy" decoding="async" onerror="handleImageError(this)" />
         <span class="card-category-badge">${service.categoryName}</span>
       </div>
       <div class="service-info">

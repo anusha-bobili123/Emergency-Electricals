@@ -340,7 +340,7 @@ nav.desktop-nav a:hover {
       rgba(15, 23, 42, 0.75) 0%,
       rgba(15, 23, 42, 0.85) 100%
     ),
-    url("../images/hero_bg.jpg")
+    url("../images/hero_bg.webp")
     center/cover no-repeat;
 }
 
