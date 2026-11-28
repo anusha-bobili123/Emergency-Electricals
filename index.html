@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="Esm56O3B8vfhukVbi354PsD_tlJR22bjV63woaGB57g" /> <!-- gitleaks:allow -->
 
-  <title>Emergency Electricals | Electrical Services in Bangalore</title>
+  <title>Emergency Electricals | 24/7 Electrician in Electronic City, Bangalore</title>
+
+  <link rel="canonical" href="https://emergency-electricals.vercel.app/" />
 
   <meta
     name="description"
@@ -17,6 +19,7 @@
 
   <!-- Link Preview (WhatsApp, Facebook, LinkedIn, X) -->
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://emergency-electricals.vercel.app/" />
   <meta property="og:site_name" content="Emergency Electricals" />
   <meta property="og:title" content="Emergency Electricals | 24/7 Electrician in Electronic City, Bangalore" />
   <meta property="og:description" content="Fast 24/7 electrical repairs, wiring, earthing, EV charger and appliance installation in Electronic City, Bangalore. Call +91 6302688718." />
@@ -64,7 +67,10 @@
   <!-- Modern Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Load the hero background early (it is the first thing visitors see) -->
+  <link rel="preload" as="image" href="images/hero_bg.webp" type="image/webp" fetchpriority="high" />
 
   <!-- External Stylesheet -->
   <link rel="stylesheet" href="css/styles.css" />
@@ -219,7 +225,7 @@
 
     <div class="about-grid">
       <div class="about-image-wrapper">
-        <img class="about-image" src="images/about_electrical.jpg" alt="Professional Electrical Solutions" />
+        <img class="about-image" src="images/about_electrical.webp" alt="Professional Electrical Solutions" width="1000" height="558" loading="lazy" decoding="async" />
       </div>
 
       <div class="about-text">
@@ -423,8 +429,8 @@
 </a>
 
 <!-- External JavaScript Modules -->
-<script src="js/services.js"></script>
-<script src="js/main.js"></script>
+<script src="js/services.js" defer></script>
+<script src="js/main.js" defer></script>
 
 </body>
 </html>
