@@ -2,6 +2,7 @@
 const servicesData = [
   {
     id: 1,
+    page: "/services/electrical-issues",
     title: "Electrical Issues",
     category: "emergency",
     categoryName: "Emergency & Repairs",
@@ -41,6 +42,7 @@ const servicesData = [
   },
   {
     id: 5,
+    page: "/services/tv-installation",
     title: "TV Installation",
     category: "installations",
     categoryName: "Installations & Appliances",
@@ -60,6 +62,7 @@ const servicesData = [
   },
   {
     id: 7,
+    page: "/services/ac-wiring-installation",
     title: "AC Wiring Installation",
     category: "wiring",
     categoryName: "Wiring & Lighting",
@@ -79,6 +82,7 @@ const servicesData = [
   },
   {
     id: 9,
+    page: "/services/switch-box-installation",
     title: "Switch Box Installation",
     category: "wiring",
     categoryName: "Wiring & Lighting",
@@ -88,6 +92,7 @@ const servicesData = [
   },
   {
     id: 10,
+    page: "/services/electric-bike-charger-installation",
     title: "Electric Bike Charger Installation",
     category: "power",
     categoryName: "EV Chargers & Power",
@@ -107,6 +112,7 @@ const servicesData = [
   },
   {
     id: 12,
+    page: "/services/fuse-replacement",
     title: "Fuse Replacement",
     category: "emergency",
     categoryName: "Emergency & Repairs",
@@ -116,6 +122,7 @@ const servicesData = [
   },
   {
     id: 13,
+    page: "/services/panel-board-installation",
     title: "Panel Board Installation",
     category: "power",
     categoryName: "EV Chargers & Power",
@@ -125,6 +132,7 @@ const servicesData = [
   },
   {
     id: 14,
+    page: "/services/fan-installation",
     title: "Fan Installation",
     category: "installations",
     categoryName: "Installations & Appliances",
@@ -134,6 +142,7 @@ const servicesData = [
   },
   {
     id: 15,
+    page: "/services/chandelier-installation",
     title: "Chandelier Installation",
     category: "installations",
     categoryName: "Installations & Appliances",
@@ -143,6 +152,7 @@ const servicesData = [
   },
   {
     id: 16,
+    page: "/services/electrical-interiors",
     title: "Electrical Interiors",
     category: "wiring",
     categoryName: "Wiring & Lighting",
@@ -152,6 +162,7 @@ const servicesData = [
   },
   {
     id: 17,
+    page: "/services/electrical-panel-board-repairs",
     title: "Electrical Panel Board Repairs",
     category: "emergency",
     categoryName: "Emergency & Repairs",
@@ -161,6 +172,7 @@ const servicesData = [
   },
   {
     id: 18,
+    page: "/services/home-appliances-installation",
     title: "Home Appliances Installation",
     category: "installations",
     categoryName: "Installations & Appliances",
@@ -170,6 +182,7 @@ const servicesData = [
   },
   {
     id: 19,
+    page: "/services/mcb-installation",
     title: "Electrical MCB Installation",
     category: "power",
     categoryName: "EV Chargers & Power",
@@ -179,6 +192,7 @@ const servicesData = [
   },
   {
     id: 20,
+    page: "/services/ups-installation-and-repairs",
     title: "UPS Installation and Repairs",
     category: "emergency",
     categoryName: "Emergency & Repairs",
@@ -188,6 +202,7 @@ const servicesData = [
   },
   {
     id: 21,
+    page: "/services/grounding-installation",
     title: "Grounding Installation",
     category: "power",
     categoryName: "EV Chargers & Power",
@@ -197,6 +212,7 @@ const servicesData = [
   },
   {
     id: 22,
+    page: "/services/general-electrical-repairs",
     title: "General Repairs",
     category: "emergency",
     categoryName: "Emergency & Repairs",
@@ -206,6 +222,7 @@ const servicesData = [
   },
   {
     id: 23,
+    page: "/services/electrical-inspections",
     title: "Electrical Inspections",
     category: "wiring",
     categoryName: "Wiring & Lighting",
@@ -215,6 +232,7 @@ const servicesData = [
   },
   {
     id: 24,
+    page: "/services/electrical-fixture-installation",
     title: "Electrical Fixture Installation",
     category: "installations",
     categoryName: "Installations & Appliances",
@@ -224,6 +242,7 @@ const servicesData = [
   },
   {
     id: 25,
+    page: "/services/outdoor-lighting-installation",
     title: "Outdoor Lighting Installation",
     category: "wiring",
     categoryName: "Wiring & Lighting",
@@ -233,6 +252,7 @@ const servicesData = [
   },
   {
     id: 26,
+    page: "/services/manual-changeover-installation",
     title: "Electrical Manual Changeover Installation",
     category: "power",
     categoryName: "EV Chargers & Power",
@@ -242,6 +262,7 @@ const servicesData = [
   },
   {
     id: 27,
+    page: "/services/profile-light-installation",
     title: "Electrical Profile Light Installation",
     category: "wiring",
     categoryName: "Wiring & Lighting",
