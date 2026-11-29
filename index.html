@@ -73,7 +73,7 @@
   <link rel="preload" as="image" href="images/hero_bg.webp" type="image/webp" fetchpriority="high" />
 
   <!-- External Stylesheet -->
-  <link rel="stylesheet" href="css/styles.css?v=2" />
+  <link rel="stylesheet" href="css/styles.css?v=3" />
 </head>
 
 <body>
@@ -124,7 +124,7 @@
       <div class="brand-logo">
         <svg><use href="#icon-lightning"/></svg>
       </div>
-      <h1>Emergency <span>Electricals</span></h1>
+      <span class="brand-name">Emergency <span>Electricals</span></span>
     </a>
 
     <nav class="desktop-nav">
@@ -200,7 +200,7 @@
     <div class="hero-badge">
       <svg class="icon"><use href="#icon-lightning"/></svg> 24/7 Fast Electrical Service in Bangalore
     </div>
-    <h2>Reliable & Emergency Electrical Services You Can Trust</h2>
+    <h1>Reliable &amp; Emergency Electrical Services in Electronic City, Bangalore</h1>
     <p>Professional repair, wiring, earthing, EV charger, and appliance installation across Electronic City and Bangalore.</p>
 
     <div class="hero-buttons">
@@ -280,14 +280,15 @@
     <button class="panel-close-btn" onclick="closeServiceSlidePanel()" aria-label="Close panel">
       <svg class="icon"><use href="#icon-close"/></svg>
     </button>
-    <img id="panelImage" src="" alt="Service panel detail image" />
-    <span class="panel-category-badge" id="panelCategory">Category</span>
+    <img id="panelImage" alt="" />
+    <span class="panel-category-badge" id="panelCategory"></span>
   </div>
 
   <div class="panel-body">
     <div>
-      <h2 id="panelTitle">Service Title</h2>
-      <p id="panelDescription">Detailed service description will appear here.</p>
+      <h2 id="panelTitle"></h2>
+      <p id="panelDescription"></p>
+      <a id="panelPageLink" class="panel-page-link" href="#" hidden>Read full service details &rarr;</a>
     </div>
 
     <div class="panel-contact-box">
@@ -415,6 +416,14 @@
 
 <!-- ================= FOOTER ================= -->
 <footer>
+  <nav class="footer-services" aria-label="Popular services">
+    <a href="/services/earthing-fault-finding">Earthing Fault Finding</a>
+    <a href="/services/earthing-installation">Earthing Installation</a>
+    <a href="/services/electrical-power-failure">Power Failure Repair</a>
+    <a href="/services/electric-car-charger-installation">EV Car Charger Installation</a>
+    <a href="/services/electrical-wiring-installation">House Wiring</a>
+    <a href="/services/geyser-installation-and-repair">Geyser Installation &amp; Repair</a>
+  </nav>
   <div class="footer-contact">
     <a href="tel:+916302688718">📞 +91 6302688718</a>
     <a href="mailto:emergencyelectricals22@gmail.com">✉️ emergencyelectricals22@gmail.com</a>
@@ -429,8 +438,8 @@
 </a>
 
 <!-- External JavaScript Modules -->
-<script src="js/services.js?v=2" defer></script>
-<script src="js/main.js?v=2" defer></script>
+<script src="js/services.js?v=3" defer></script>
+<script src="js/main.js?v=3" defer></script>
 
 </body>
 </html>

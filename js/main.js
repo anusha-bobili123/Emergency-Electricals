@@ -70,11 +70,21 @@ function openServiceSlidePanel(id) {
 
   const panelImg = document.getElementById("panelImage");
   panelImg.src = service.image;
+  panelImg.alt = service.title;
   panelImg.onerror = function() { handleImageError(this); };
 
   document.getElementById("panelTitle").textContent = service.title;
   document.getElementById("panelCategory").textContent = service.categoryName;
   document.getElementById("panelDescription").textContent = service.description;
+
+  // Link to the full service page, for services that have one
+  const pageLink = document.getElementById("panelPageLink");
+  if (service.page) {
+    pageLink.href = service.page;
+    pageLink.hidden = false;
+  } else {
+    pageLink.hidden = true;
+  }
 
   const encodedText = encodeURIComponent(`Hi Emergency Electricals, I am interested in ${service.title} service in Electronic City.`);
   document.getElementById("panelWhatsappBtn").href = `https://wa.me/916302688718?text=${encodedText}`;

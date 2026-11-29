@@ -11,6 +11,7 @@ const servicesData = [
   },
   {
     id: 2,
+    page: "/services/electrical-power-failure",
     title: "Electrical Power Failure",
     category: "emergency",
     categoryName: "Emergency & Repairs",
@@ -20,6 +21,7 @@ const servicesData = [
   },
   {
     id: 3,
+    page: "/services/earthing-installation",
     title: "Earthing Installation",
     category: "power",
     categoryName: "EV Chargers & Power",
@@ -29,6 +31,7 @@ const servicesData = [
   },
   {
     id: 4,
+    page: "/services/earthing-fault-finding",
     title: "Earthing Fault Finding",
     category: "emergency",
     categoryName: "Emergency & Repairs",
@@ -47,6 +50,7 @@ const servicesData = [
   },
   {
     id: 6,
+    page: "/services/geyser-installation-and-repair",
     title: "Geyser Installation and Repair",
     category: "installations",
     categoryName: "Installations & Appliances",
@@ -65,6 +69,7 @@ const servicesData = [
   },
   {
     id: 8,
+    page: "/services/electrical-wiring-installation",
     title: "All Electrical Wiring Installation",
     category: "wiring",
     categoryName: "Wiring & Lighting",
@@ -92,6 +97,7 @@ const servicesData = [
   },
   {
     id: 11,
+    page: "/services/electric-car-charger-installation",
     title: "Electric Car Charger Installation",
     category: "power",
     categoryName: "EV Chargers & Power",
