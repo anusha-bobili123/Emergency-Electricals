@@ -96,7 +96,9 @@ function openServiceSlidePanel(id) {
 
 // Close Right Slide-Over Detail Panel
 function closeServiceSlidePanel() {
-  document.getElementById("servicePanelBackdrop").classList.remove("active");
+  const backdrop = document.getElementById("servicePanelBackdrop");
+  if (!backdrop) return; // service pages have no slide-over panel
+  backdrop.classList.remove("active");
   document.getElementById("serviceSlidePanel").classList.remove("active");
   document.body.style.overflow = "auto";
 }
